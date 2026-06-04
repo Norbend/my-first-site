@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Norbert E. Enders — Lean Six Sigma Master Black Belt and Agile Coach." />
+    <title>Norbert E. Enders</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="logo" href="#">NE</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#focus">Focus</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode"><span aria-hidden="true">◐</span></button></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <p class="eyebrow">Welcome</p>
+        <h1>Norbert E. Enders</h1>
+        <p class="lead">Lean Six Sigma Master Black Belt and Agile Coach — helping teams deliver with clarity, discipline, and continuous improvement.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Get in touch</a>
+          <a class="btn btn-secondary" href="https://github.com/Norbend" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </section>
+      <section id="about" class="section">
+        <h2>About</h2>
+        <p>I blend rigorous process excellence with modern agile practices. Whether it is reducing variation on the shop floor or coaching product teams through delivery, I focus on outcomes people can measure and sustain.</p>
+      </section>
+      <section id="focus" class="section">
+        <h2>Focus areas</h2>
+        <ul class="card-grid">
+          <li class="card"><h3>Lean Six Sigma</h3><p>DMAIC, statistical thinking, and capability-building at scale.</p></li>
+          <li class="card"><h3>Agile coaching</h3><p>Scrum, Kanban, and team health — from ceremony to culture.</p></li>
+          <li class="card"><h3>Continuous improvement</h3><p>Systems that learn: metrics, retrospectives, and leader standard work.</p></li>
+        </ul>
+      </section>
+      <section id="contact" class="section contact">
+        <h2>Contact</h2>
+        <p>Reach out for coaching, workshops, or collaboration. This site was built as a first project with <a href="https://x.ai">Grok Build</a>.</p>
+        <a class="btn btn-primary" href="mailto:hello@example.com">Send an email</a>
+      </section>
+    </main>
+    <footer class="site-footer"><p>&copy; <span id="year"></span> Norbert E. Enders</p></footer>
+    <script>
+      const toggle = document.getElementById("theme-toggle");
+      if (localStorage.getItem("theme") === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      toggle.addEventListener("click", () => {
+        const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        if (isDark) { document.documentElement.removeAttribute("data-theme"); localStorage.setItem("theme", "light"); }
+        else { document.documentElement.setAttribute("data-theme", "dark"); localStorage.setItem("theme", "dark"); }
+      });
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
